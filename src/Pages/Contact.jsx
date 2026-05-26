@@ -1,6 +1,6 @@
 function Contact() {
   return (
-    <section className="contact">
+    <section className="contact" id="contact">
       <h2>Contact Me</h2>
 
       <form>
@@ -8,7 +8,7 @@ function Contact() {
         <input type="email" placeholder="Your Email" />
         <textarea placeholder="Your Message"></textarea>
 
-        <button type="submit">Send</button>
+        <button type="submit">Send Message</button>
       </form>
     </section>
   );

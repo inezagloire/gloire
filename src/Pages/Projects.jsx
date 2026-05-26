@@ -1,21 +1,21 @@
 function Projects() {
   const projects = [
     {
-      title: "Portfolio Website",
-      desc: "My personal React portfolio website.",
+      title: "Attendance System",
+      desc: "Full-stack system for managing student attendance.",
     },
     {
-      title: "Todo App",
-      desc: "Simple todo application using React.",
+      title: "Portfolio Website",
+      desc: "Responsive personal portfolio built with React.",
     },
     {
       title: "Weather App",
-      desc: "Weather application using API.",
+      desc: "API-based weather forecasting application.",
     },
   ];
 
   return (
-    <section className="projects">
+    <section className="projects" id="projects">
       <h2>Projects</h2>
 
       <div className="project-container">

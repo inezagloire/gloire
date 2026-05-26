@@ -1,10 +1,18 @@
 function Home() {
   return (
-    <section className="home">
-      <h1>Hello, I'm Gloire</h1>
-      <p>Frontend Developer learning React</p>
+    <section className="home" id="home">
+      <h1>
+        Hello, I'm <span>Gloire</span>
+      </h1>
 
-      <button>View Projects</button>
+      <p>
+        Frontend Developer passionate about building modern,
+        responsive and user-friendly web applications.
+      </p>
+
+      <a href="#projects">
+        <button>View My Work</button>
+      </a>
     </section>
   );
 }
